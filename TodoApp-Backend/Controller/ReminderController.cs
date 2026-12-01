@@ -11,7 +11,7 @@ namespace TodoApp_Backend.Controller
         private readonly IReminderService _s;
         private readonly IConfiguration _c;
 
-        public ReminderController(ReminderServices s, IConfiguration c)
+        public ReminderController(IReminderService s, IConfiguration c)
         {
             _s = s;
             _c = c;

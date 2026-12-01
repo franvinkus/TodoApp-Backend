@@ -40,9 +40,9 @@ builder.Services.AddScoped<ITodoService, TodoServices>();
 builder.Services.AddScoped<IUserService, UserServices>();
 builder.Services.AddScoped<IUserRepository, UserRepository>();
 builder.Services.AddScoped<ITodoRepository, TodoRepository>();
+builder.Services.AddTransient<IReminderService, ReminderServices>();
 builder.Services.AddTransient<IJwtService, JwtService>();
 builder.Services.AddTransient<ICryptographyService, CryptographyService>();
-builder.Services.AddTransient<IReminderService, ReminderServices>();
 builder.Services.AddTransient<IEmailService, EmailServices>();
 
 builder.Services.AddCors(options =>
